@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "14da3ac7_ac4bea88",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 14010
+      },
+      "writtenOn": "2026-11-25T14:59:37Z",
+      "side": 1,
+      "message": "This fixes battery status in recovery on eqs, however it breaks any sm8475 device not using a super_modem partition but a regular one. Are there any? We need to somehow make it conditional if so.",
+      "revId": "2eb90ecbaff24688fa00b6b0fa7a361d7d36f749",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
