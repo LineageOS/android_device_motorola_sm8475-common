@@ -16,6 +16,24 @@
       "message": "Needs to go in hardware/motorola",
       "revId": "6f13b9e20eda7a76bbd0471ebc02f98dabf9760d",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "567013b5_220203d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-11-29T23:48:42Z",
+      "side": 1,
+      "message": "Maybe this should go in hiphi devicetree instead, since its device specific",
+      "parentUuid": "16dbcf84_7ed90525",
+      "revId": "6f13b9e20eda7a76bbd0471ebc02f98dabf9760d",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
