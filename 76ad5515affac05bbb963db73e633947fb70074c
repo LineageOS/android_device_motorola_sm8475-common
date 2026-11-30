@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fa3bce4f_c496dffd",
+        "filename": "sm8475.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-11-30T05:53:10Z",
+      "side": 1,
+      "message": "Unrelated change",
+      "revId": "76ad5515affac05bbb963db73e633947fb70074c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
