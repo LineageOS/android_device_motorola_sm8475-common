@@ -16,6 +16,24 @@
       "message": "This looks unsorted",
       "revId": "49a2f2c751461aadc3907f119814ec93b1457e28",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef32e643_e392ef64",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 556,
+      "author": {
+        "id": 19252
+      },
+      "writtenOn": "2026-11-30T22:46:34Z",
+      "side": 1,
+      "message": "Thanks for the review! I ran \"sort-blobs-list.py --dir-first\" this time",
+      "parentUuid": "08a3a891_fc319e8f",
+      "revId": "49a2f2c751461aadc3907f119814ec93b1457e28",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
