@@ -16,6 +16,24 @@
       "message": "Unrelated change",
       "revId": "b4a4cdf5e953ef19ba171a49dfd3c0ba15d7fc03",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "543efa35_70fe3446",
+        "filename": "BoardConfigCommon.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 19252
+      },
+      "writtenOn": "2026-11-30T22:47:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b8c2a3d9_1a18d353",
+      "revId": "b4a4cdf5e953ef19ba171a49dfd3c0ba15d7fc03",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
